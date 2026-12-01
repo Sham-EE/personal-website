@@ -1,5 +1,72 @@
 [
   {
+    "month": "December 2026",
+    "artists": [
+      {
+        "name": "Cameron Winter",
+        "img": "https://i.scdn.co/image/ab6761610000517470fea1b7a7a5c70c895109dc",
+        "genres": []
+      },
+      {
+        "name": "drug bug",
+        "img": "https://i.scdn.co/image/ab676161000051741a163f165295422045a62945",
+        "genres": []
+      },
+      {
+        "name": "Masakatsu Takagi",
+        "img": "https://i.scdn.co/image/ab676161000051748e4d414953fe6e1fe37cca1e",
+        "genres": []
+      },
+      {
+        "name": "Twenty One Pilots",
+        "img": "https://i.scdn.co/image/ab6761610000517461a7ea26d33ded218cd1e59d",
+        "genres": []
+      },
+      {
+        "name": "You'll Never Get to Heaven",
+        "img": "https://i.scdn.co/image/ef05e431091838e7fb2c4b3ad202c755b421f2d2",
+        "genres": []
+      },
+      {
+        "name": "Cocteau Twins",
+        "img": "https://i.scdn.co/image/ab6761610000517400f01cecce8a4475c3de0998",
+        "genres": []
+      },
+      {
+        "name": "George Clanton",
+        "img": "https://i.scdn.co/image/ab67616100005174803fcf5ca41d460fcbc8e61c",
+        "genres": []
+      },
+      {
+        "name": "Alice Phoebe Lou",
+        "img": "https://i.scdn.co/image/ab676161000051745d2ce0048a6e0974b08ae73e",
+        "genres": []
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Love Takes Miles - Live at Carnegie Hall",
+        "artist": "Cameron Winter"
+      },
+      {
+        "title": "It All Fell in the River - Live at Carnegie Hall",
+        "artist": "Cameron Winter"
+      },
+      {
+        "title": "Nausicaä (Love Will Be Revealed)",
+        "artist": "Cameron Winter"
+      },
+      {
+        "title": "Axolotl",
+        "artist": "C418"
+      },
+      {
+        "title": "sometimes it gets worse",
+        "artist": "drug bug"
+      }
+    ]
+  },
+  {
     "month": "November 2026",
     "artists": [
       {
