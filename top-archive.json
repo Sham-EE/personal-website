@@ -3,13 +3,13 @@
     "month": "December 2026",
     "artists": [
       {
-        "name": "drug bug",
-        "img": "https://i.scdn.co/image/ab676161000051741a163f165295422045a62945",
+        "name": "Masakatsu Takagi",
+        "img": "https://i.scdn.co/image/ab676161000051748e4d414953fe6e1fe37cca1e",
         "genres": []
       },
       {
-        "name": "Masakatsu Takagi",
-        "img": "https://i.scdn.co/image/ab676161000051748e4d414953fe6e1fe37cca1e",
+        "name": "drug bug",
+        "img": "https://i.scdn.co/image/ab676161000051741a163f165295422045a62945",
         "genres": []
       },
       {
@@ -49,10 +49,6 @@
         "artist": "C418"
       },
       {
-        "title": "Love Takes Miles - Live at Carnegie Hall",
-        "artist": "Cameron Winter"
-      },
-      {
         "title": "Marginalia #181",
         "artist": "Masakatsu Takagi"
       },
@@ -61,8 +57,12 @@
         "artist": "Iceage"
       },
       {
-        "title": "Nausicaä (Love Will Be Revealed)",
+        "title": "Love Takes Miles - Live at Carnegie Hall",
         "artist": "Cameron Winter"
+      },
+      {
+        "title": "Seraphim",
+        "artist": "drug bug"
       }
     ]
   },
