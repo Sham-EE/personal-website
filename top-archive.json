@@ -8,18 +8,23 @@
         "genres": []
       },
       {
-        "name": "Cameron Winter",
-        "img": "https://i.scdn.co/image/ab6761610000517470fea1b7a7a5c70c895109dc",
-        "genres": []
-      },
-      {
         "name": "Masakatsu Takagi",
         "img": "https://i.scdn.co/image/ab676161000051748e4d414953fe6e1fe37cca1e",
         "genres": []
       },
       {
+        "name": "Cameron Winter",
+        "img": "https://i.scdn.co/image/ab6761610000517470fea1b7a7a5c70c895109dc",
+        "genres": []
+      },
+      {
         "name": "You'll Never Get to Heaven",
         "img": "https://i.scdn.co/image/ef05e431091838e7fb2c4b3ad202c755b421f2d2",
+        "genres": []
+      },
+      {
+        "name": "Iceage",
+        "img": "https://i.scdn.co/image/ab67616100005174db28ecaafc0f410a3990e329",
         "genres": []
       },
       {
@@ -36,33 +41,28 @@
         "name": "Twenty One Pilots",
         "img": "https://i.scdn.co/image/ab6761610000517461a7ea26d33ded218cd1e59d",
         "genres": []
-      },
-      {
-        "name": "Iceage",
-        "img": "https://i.scdn.co/image/ab67616100005174db28ecaafc0f410a3990e329",
-        "genres": []
       }
     ],
     "tracks": [
       {
-        "title": "Love Takes Miles - Live at Carnegie Hall",
-        "artist": "Cameron Winter"
-      },
-      {
         "title": "Axolotl",
         "artist": "C418"
+      },
+      {
+        "title": "Love Takes Miles - Live at Carnegie Hall",
+        "artist": "Cameron Winter"
       },
       {
         "title": "Marginalia #181",
         "artist": "Masakatsu Takagi"
       },
       {
-        "title": "Nausicaä (Love Will Be Revealed)",
-        "artist": "Cameron Winter"
-      },
-      {
         "title": "Star",
         "artist": "Iceage"
+      },
+      {
+        "title": "Nausicaä (Love Will Be Revealed)",
+        "artist": "Cameron Winter"
       }
     ]
   },
