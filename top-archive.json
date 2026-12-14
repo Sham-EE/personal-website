@@ -38,8 +38,8 @@
         "genres": []
       },
       {
-        "name": "The Beach Boys",
-        "img": "https://i.scdn.co/image/ab6761610000517403403f173bbd82bf5fa559e5",
+        "name": "TV Girl",
+        "img": "https://i.scdn.co/image/ab67616100005174d80695211689a9c8c3fee3b0",
         "genres": []
       }
     ],
@@ -57,12 +57,12 @@
         "artist": "C418"
       },
       {
-        "title": "Seraphim",
-        "artist": "drug bug"
+        "title": "On The Beach",
+        "artist": "Nagisa Ni Te"
       },
       {
-        "title": "Marginalia #181",
-        "artist": "Masakatsu Takagi"
+        "title": "Seraphim",
+        "artist": "drug bug"
       }
     ]
   },
