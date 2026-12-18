@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-18T00:07:20.378Z",
+    "when": "Dec 18 · 12:07 AM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-18T00:05:26.477Z",
+    "when": "Dec 18 · 12:05 AM",
+    "title": "Drug Bug",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-18T00:02:22.577Z",
+    "when": "Dec 18 · 12:02 AM",
+    "title": "Good Kisserz",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-17T23:59:26.480Z",
+    "when": "Dec 17 · 11:59 PM",
+    "title": "Wolf Cut",
+    "artist": "WillyRodriguezWasTaken, flaming top hat",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-17T23:55:57.952Z",
+    "when": "Dec 17 · 11:55 PM",
+    "title": "Bad Therapists",
+    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
+    "album": "Bad Therapists"
+  },
+  {
     "ts": "2026-12-17T23:02:15.196Z",
     "when": "Dec 17 · 11:02 PM",
     "title": "Big Ideas",
@@ -663,40 +698,5 @@
     "title": "cut your hair",
     "artist": "drug bug",
     "album": "a seasons end."
-  },
-  {
-    "ts": "2026-12-15T15:06:18.171Z",
-    "when": "Dec 15 · 3:06 PM",
-    "title": "Strangers In The Night - 2008 Remastered",
-    "artist": "Frank Sinatra",
-    "album": "Nothing But The Best (2008 Remastered)"
-  },
-  {
-    "ts": "2026-12-15T15:03:32.754Z",
-    "when": "Dec 15 · 3:03 PM",
-    "title": "Boîte De Nuit",
-    "artist": "Oh, Yoko",
-    "album": "I Love You..."
-  },
-  {
-    "ts": "2026-12-15T15:00:24.265Z",
-    "when": "Dec 15 · 3:00 PM",
-    "title": "Back to the Old House - 2011 Remaster",
-    "artist": "The Smiths",
-    "album": "Louder Than Bombs"
-  },
-  {
-    "ts": "2026-12-15T14:57:17.169Z",
-    "when": "Dec 15 · 2:57 PM",
-    "title": "mother-of-pearl",
-    "artist": "Iceage",
-    "album": "For Love of Grace & the Hereafter"
-  },
-  {
-    "ts": "2026-12-15T14:32:44.750Z",
-    "when": "Dec 15 · 2:32 PM",
-    "title": "Locket",
-    "artist": "Crumb",
-    "album": "Locket"
   }
 ]
