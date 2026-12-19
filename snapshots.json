@@ -1,5 +1,285 @@
 [
   {
+    "ts": "2026-12-19T20:03:48.214Z",
+    "when": "Dec 19 · 8:03 PM",
+    "title": "Big Apple",
+    "artist": "drug bug",
+    "album": "Grapefruit Technique"
+  },
+  {
+    "ts": "2026-12-19T20:01:48.307Z",
+    "when": "Dec 19 · 8:01 PM",
+    "title": "star sick - Alex Mix",
+    "artist": "drug bug",
+    "album": "songs of a drug bug"
+  },
+  {
+    "ts": "2026-12-19T19:55:11.234Z",
+    "when": "Dec 19 · 7:55 PM",
+    "title": "I can't help myself",
+    "artist": "drug bug",
+    "album": "I can't help myself / I can't stop loving you"
+  },
+  {
+    "ts": "2026-12-19T19:52:48.104Z",
+    "when": "Dec 19 · 7:52 PM",
+    "title": "Grapefruit Technique",
+    "artist": "drug bug",
+    "album": "Grapefruit Technique"
+  },
+  {
+    "ts": "2026-12-19T19:49:18.897Z",
+    "when": "Dec 19 · 7:49 PM",
+    "title": "In my eyes",
+    "artist": "drug bug",
+    "album": "Grapefruit Technique"
+  },
+  {
+    "ts": "2026-12-19T19:46:30.398Z",
+    "when": "Dec 19 · 7:46 PM",
+    "title": "kennel",
+    "artist": "drug bug",
+    "album": "songs of a drug bug"
+  },
+  {
+    "ts": "2026-12-19T19:43:36.276Z",
+    "when": "Dec 19 · 7:43 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:41:42.450Z",
+    "when": "Dec 19 · 7:41 PM",
+    "title": "Drug Bug",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T19:38:36.787Z",
+    "when": "Dec 19 · 7:38 PM",
+    "title": "Good Kisserz",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:35:40.783Z",
+    "when": "Dec 19 · 7:35 PM",
+    "title": "Wolf Cut",
+    "artist": "WillyRodriguezWasTaken, flaming top hat",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:32:12.262Z",
+    "when": "Dec 19 · 7:32 PM",
+    "title": "Bad Therapists",
+    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:29:29.182Z",
+    "when": "Dec 19 · 7:29 PM",
+    "title": "*it merely marches forward*",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "wetdream"
+  },
+  {
+    "ts": "2026-12-19T19:28:12.181Z",
+    "when": "Dec 19 · 7:28 PM",
+    "title": "Power Walker",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T19:24:45.439Z",
+    "when": "Dec 19 · 7:24 PM",
+    "title": "Come Back",
+    "artist": "Jimmie Spheeris",
+    "album": "Isle of View"
+  },
+  {
+    "ts": "2026-12-19T19:20:19.179Z",
+    "when": "Dec 19 · 7:20 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:18:25.369Z",
+    "when": "Dec 19 · 7:18 PM",
+    "title": "Drug Bug",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T19:15:21.374Z",
+    "when": "Dec 19 · 7:15 PM",
+    "title": "Good Kisserz",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:12:25.350Z",
+    "when": "Dec 19 · 7:12 PM",
+    "title": "Wolf Cut",
+    "artist": "WillyRodriguezWasTaken, flaming top hat",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:08:56.807Z",
+    "when": "Dec 19 · 7:08 PM",
+    "title": "Bad Therapists",
+    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T19:06:13.773Z",
+    "when": "Dec 19 · 7:06 PM",
+    "title": "*it merely marches forward*",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "wetdream"
+  },
+  {
+    "ts": "2026-12-19T19:04:56.768Z",
+    "when": "Dec 19 · 7:04 PM",
+    "title": "Power Walker",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T19:01:28.869Z",
+    "when": "Dec 19 · 7:01 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T18:59:34.966Z",
+    "when": "Dec 19 · 6:59 PM",
+    "title": "Drug Bug",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T18:56:31.064Z",
+    "when": "Dec 19 · 6:56 PM",
+    "title": "Good Kisserz",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T18:53:34.965Z",
+    "when": "Dec 19 · 6:53 PM",
+    "title": "Wolf Cut",
+    "artist": "WillyRodriguezWasTaken, flaming top hat",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T18:50:06.464Z",
+    "when": "Dec 19 · 6:50 PM",
+    "title": "Bad Therapists",
+    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T18:47:23.461Z",
+    "when": "Dec 19 · 6:47 PM",
+    "title": "*it merely marches forward*",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "wetdream"
+  },
+  {
+    "ts": "2026-12-19T18:46:06.396Z",
+    "when": "Dec 19 · 6:46 PM",
+    "title": "Power Walker",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T18:08:15.182Z",
+    "when": "Dec 19 · 6:08 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T18:06:09.783Z",
+    "when": "Dec 19 · 6:06 PM",
+    "title": "glass petals",
+    "artist": "beach scum",
+    "album": "glass petals"
+  },
+  {
+    "ts": "2026-12-19T18:02:54.782Z",
+    "when": "Dec 19 · 6:02 PM",
+    "title": "Stars",
+    "artist": "Hum",
+    "album": "You'd Prefer An Astronaut"
+  },
+  {
+    "ts": "2026-12-19T17:57:45.177Z",
+    "when": "Dec 19 · 5:57 PM",
+    "title": "Come Back",
+    "artist": "Jimmie Spheeris",
+    "album": "Isle of View"
+  },
+  {
+    "ts": "2026-12-19T17:53:18.977Z",
+    "when": "Dec 19 · 5:53 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T17:51:25.077Z",
+    "when": "Dec 19 · 5:51 PM",
+    "title": "Drug Bug",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T17:48:21.171Z",
+    "when": "Dec 19 · 5:48 PM",
+    "title": "Good Kisserz",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T17:45:25.069Z",
+    "when": "Dec 19 · 5:45 PM",
+    "title": "Wolf Cut",
+    "artist": "WillyRodriguezWasTaken, flaming top hat",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T17:41:56.566Z",
+    "when": "Dec 19 · 5:41 PM",
+    "title": "Bad Therapists",
+    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
+    "album": "Bad Therapists"
+  },
+  {
+    "ts": "2026-12-19T17:39:13.512Z",
+    "when": "Dec 19 · 5:39 PM",
+    "title": "*it merely marches forward*",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "wetdream"
+  },
+  {
+    "ts": "2026-12-19T17:37:56.516Z",
+    "when": "Dec 19 · 5:37 PM",
+    "title": "Power Walker",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Silly Love Songs For Unfortunate Breakups"
+  },
+  {
+    "ts": "2026-12-19T16:10:22.488Z",
+    "when": "Dec 19 · 4:10 PM",
+    "title": "I Been Young",
+    "artist": "George Clanton",
+    "album": "Ooh Rap I Ya"
+  },
+  {
     "ts": "2026-12-18T22:18:44.770Z",
     "when": "Dec 18 · 10:18 PM",
     "title": "I Been Young",
@@ -418,285 +698,5 @@
     "title": "Wolf Cut",
     "artist": "WillyRodriguezWasTaken, flaming top hat",
     "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-16T22:48:43.343Z",
-    "when": "Dec 16 · 10:48 PM",
-    "title": "Good Kisserz",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-16T22:45:47.249Z",
-    "when": "Dec 16 · 10:45 PM",
-    "title": "♥",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T22:44:17.348Z",
-    "when": "Dec 16 · 10:44 PM",
-    "title": "Power Walker",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Silly Love Songs For Unfortunate Breakups"
-  },
-  {
-    "ts": "2026-12-16T22:41:02.947Z",
-    "when": "Dec 16 · 10:41 PM",
-    "title": "Heartbreak and Handjobs",
-    "artist": "WillyRodriguezWasTaken, Star Starer",
-    "album": "Spirit Number"
-  },
-  {
-    "ts": "2026-12-16T22:38:54.249Z",
-    "when": "Dec 16 · 10:38 PM",
-    "title": "Vampira",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-16T22:34:40.243Z",
-    "when": "Dec 16 · 10:34 PM",
-    "title": "Vampira",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-16T22:32:46.549Z",
-    "when": "Dec 16 · 10:32 PM",
-    "title": "Drug Bug",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Silly Love Songs For Unfortunate Breakups"
-  },
-  {
-    "ts": "2026-12-16T22:29:25.982Z",
-    "when": "Dec 16 · 10:29 PM",
-    "title": "Vampira",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-16T22:27:32.050Z",
-    "when": "Dec 16 · 10:27 PM",
-    "title": "lost in translation",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T22:21:38.100Z",
-    "when": "Dec 16 · 10:21 PM",
-    "title": "stop calling",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T22:18:09.047Z",
-    "when": "Dec 16 · 10:18 PM",
-    "title": "lost in translation",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T22:12:15.144Z",
-    "when": "Dec 16 · 10:12 PM",
-    "title": "*it merely marches forward*",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T22:04:57.815Z",
-    "when": "Dec 16 · 10:04 PM",
-    "title": "stop calling",
-    "artist": "WillyRodriguezWasTaken",
-    "album": "wetdream"
-  },
-  {
-    "ts": "2026-12-16T19:48:41.410Z",
-    "when": "Dec 16 · 7:48 PM",
-    "title": "ampharos and heartbreak",
-    "artist": "drug bug",
-    "album": "a seasons end."
-  },
-  {
-    "ts": "2026-12-16T19:48:04.211Z",
-    "when": "Dec 16 · 7:48 PM",
-    "title": "Requiem",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T19:20:09.635Z",
-    "when": "Dec 16 · 7:20 PM",
-    "title": "Seraphim",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T19:16:48.021Z",
-    "when": "Dec 16 · 7:16 PM",
-    "title": "Between Months",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T19:11:30.555Z",
-    "when": "Dec 16 · 7:11 PM",
-    "title": "Sleep, Pretty Baby",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T19:09:22.540Z",
-    "when": "Dec 16 · 7:09 PM",
-    "title": "Discotheque of My Own Misery",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T19:06:25.360Z",
-    "when": "Dec 16 · 7:06 PM",
-    "title": "Star Sick",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T18:59:50.333Z",
-    "when": "Dec 16 · 6:59 PM",
-    "title": "Not Worth It",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T18:57:31.476Z",
-    "when": "Dec 16 · 6:57 PM",
-    "title": "Blood Runs Cold",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
-  },
-  {
-    "ts": "2026-12-16T17:16:07.715Z",
-    "when": "Dec 16 · 5:16 PM",
-    "title": "Into the Night",
-    "artist": "Julee Cruise",
-    "album": "Soundtrack From Twin Peaks"
-  },
-  {
-    "ts": "2026-12-16T17:11:22.885Z",
-    "when": "Dec 16 · 5:11 PM",
-    "title": "Forbidden Doors",
-    "artist": "Tennis",
-    "album": "Pollen"
-  },
-  {
-    "ts": "2026-12-16T17:07:28.416Z",
-    "when": "Dec 16 · 5:07 PM",
-    "title": "Heaven's on Fire",
-    "artist": "The Radio Dept.",
-    "album": "Clinging to a Scheme"
-  },
-  {
-    "ts": "2026-12-16T17:03:53.119Z",
-    "when": "Dec 16 · 5:03 PM",
-    "title": "mother-of-pearl",
-    "artist": "Iceage",
-    "album": "For Love of Grace & the Hereafter"
-  },
-  {
-    "ts": "2026-12-16T16:31:06.133Z",
-    "when": "Dec 16 · 4:31 PM",
-    "title": "The Lamp Is Low",
-    "artist": "Laurindo Almeida",
-    "album": "Classical Current"
-  },
-  {
-    "ts": "2026-12-16T16:28:14.832Z",
-    "when": "Dec 16 · 4:28 PM",
-    "title": "Let It Go",
-    "artist": "Peter Broderick",
-    "album": "Blackberry"
-  },
-  {
-    "ts": "2026-12-16T16:20:59.796Z",
-    "when": "Dec 16 · 4:20 PM",
-    "title": "So Cold",
-    "artist": "Balu Brigada",
-    "album": "So Cold"
-  },
-  {
-    "ts": "2026-12-16T16:17:38.103Z",
-    "when": "Dec 16 · 4:17 PM",
-    "title": "Star",
-    "artist": "Iceage",
-    "album": "For Love of Grace & the Hereafter"
-  },
-  {
-    "ts": "2026-12-16T16:12:53.186Z",
-    "when": "Dec 16 · 4:12 PM",
-    "title": "The Girl Who Was Frightened of Ashtrays",
-    "artist": "Charlie Megira",
-    "album": "The Abtomatic Miesterzinger Mambo Chic"
-  },
-  {
-    "ts": "2026-12-16T16:09:02.405Z",
-    "when": "Dec 16 · 4:09 PM",
-    "title": "In Debt",
-    "artist": "Alan Munson, Bill Cooley",
-    "album": "In Debt"
-  },
-  {
-    "ts": "2026-12-16T16:05:15.344Z",
-    "when": "Dec 16 · 4:05 PM",
-    "title": "Come Back",
-    "artist": "Jimmie Spheeris",
-    "album": "Isle of View"
-  },
-  {
-    "ts": "2026-12-16T02:54:49.490Z",
-    "when": "Dec 16 · 2:54 AM",
-    "title": "Proud Man",
-    "artist": "Elysium",
-    "album": "Glisten"
-  },
-  {
-    "ts": "2026-12-16T02:51:26.582Z",
-    "when": "Dec 16 · 2:51 AM",
-    "title": "Dog in My Dreams",
-    "artist": "Lady Facing Left",
-    "album": "Lady Facing Left"
-  },
-  {
-    "ts": "2026-12-16T02:47:20.138Z",
-    "when": "Dec 16 · 2:47 AM",
-    "title": "The Dolphins",
-    "artist": "Fred Neil",
-    "album": "Fred Neil"
-  },
-  {
-    "ts": "2026-12-16T02:43:14.480Z",
-    "when": "Dec 16 · 2:43 AM",
-    "title": "Strictly Rule",
-    "artist": "Vetiver",
-    "album": "Tight Knit"
-  },
-  {
-    "ts": "2026-12-16T02:38:45.679Z",
-    "when": "Dec 16 · 2:38 AM",
-    "title": "Two Weeks in December",
-    "artist": "Skullcrusher",
-    "album": "Skullcrusher"
-  },
-  {
-    "ts": "2026-12-16T02:37:49.279Z",
-    "when": "Dec 16 · 2:37 AM",
-    "title": "Rainy Days",
-    "artist": "Fog Lake",
-    "album": "Inference 3"
-  },
-  {
-    "ts": "2026-12-16T02:36:01.288Z",
-    "when": "Dec 16 · 2:36 AM",
-    "title": "By This River - 2004 Digital Remaster",
-    "artist": "Brian Eno",
-    "album": "Before And After Science"
   }
 ]
