@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-20T02:02:19.314Z",
+    "when": "Dec 20 · 2:02 AM",
+    "title": "playing dead",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "wetdream"
+  },
+  {
     "ts": "2026-12-20T02:01:57.967Z",
     "when": "Dec 20 · 2:01 AM",
     "title": "stop calling",
@@ -690,13 +697,6 @@
     "when": "Dec 17 · 11:59 PM",
     "title": "Wolf Cut",
     "artist": "WillyRodriguezWasTaken, flaming top hat",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-17T23:55:57.952Z",
-    "when": "Dec 17 · 11:55 PM",
-    "title": "Bad Therapists",
-    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
     "album": "Bad Therapists"
   }
 ]
