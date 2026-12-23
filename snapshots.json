@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-23T18:35:59.787Z",
+    "when": "Dec 23 · 6:35 PM",
+    "title": "Vampira",
+    "artist": "WillyRodriguezWasTaken",
+    "album": "Bad Therapists"
+  },
+  {
     "ts": "2026-12-22T17:54:16.362Z",
     "when": "Dec 22 · 5:54 PM",
     "title": "White Rain",
@@ -690,13 +697,6 @@
     "when": "Dec 19 · 6:53 PM",
     "title": "Wolf Cut",
     "artist": "WillyRodriguezWasTaken, flaming top hat",
-    "album": "Bad Therapists"
-  },
-  {
-    "ts": "2026-12-19T18:50:06.464Z",
-    "when": "Dec 19 · 6:50 PM",
-    "title": "Bad Therapists",
-    "artist": "WillyRodriguezWasTaken, Gustavo Nome",
     "album": "Bad Therapists"
   }
 ]
