@@ -33,24 +33,24 @@
         "genres": []
       },
       {
-        "name": "Steve Lacy",
-        "img": "https://i.scdn.co/image/ab676161000051747e3150cffbfda40c6eaf28dd",
+        "name": "Slow Attack Ensemble",
+        "img": "https://i.scdn.co/image/ab676161000051740be3f32ce1261b1d6c88925c",
         "genres": []
       },
       {
-        "name": "TV Girl",
-        "img": "https://i.scdn.co/image/ab67616100005174d80695211689a9c8c3fee3b0",
+        "name": "Steve Lacy",
+        "img": "https://i.scdn.co/image/ab676161000051747e3150cffbfda40c6eaf28dd",
         "genres": []
       }
     ],
     "tracks": [
       {
-        "title": "mother-of-pearl",
-        "artist": "Iceage"
-      },
-      {
         "title": "Vampira",
         "artist": "WillyRodriguezWasTaken"
+      },
+      {
+        "title": "mother-of-pearl",
+        "artist": "Iceage"
       },
       {
         "title": "Star",
@@ -61,8 +61,8 @@
         "artist": "WillyRodriguezWasTaken"
       },
       {
-        "title": "Bad Therapists",
-        "artist": "WillyRodriguezWasTaken, Gustavo Nome"
+        "title": "Come Back",
+        "artist": "Jimmie Spheeris"
       }
     ]
   },
