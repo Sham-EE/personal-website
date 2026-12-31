@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-30T22:54:39.110Z",
+    "when": "Dec 30 · 10:54 PM",
+    "title": "i only said",
+    "artist": "my bloody valentine",
+    "album": "loveless"
+  },
+  {
     "ts": "2026-12-30T06:07:17.405Z",
     "when": "Dec 30 · 6:07 AM",
     "title": "Vernal",
@@ -691,12 +698,5 @@
     "title": "secret admirer",
     "artist": "drug bug",
     "album": "secret admirer"
-  },
-  {
-    "ts": "2026-12-28T23:44:06.863Z",
-    "when": "Dec 28 · 11:44 PM",
-    "title": "Hell for a Basement",
-    "artist": "drug bug",
-    "album": "Hell for a Basement"
   }
 ]
