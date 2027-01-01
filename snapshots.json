@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2027-01-01T07:00:23.059Z",
+    "when": "Jan 1 · 7:00 AM",
+    "title": "Marginalia #213",
+    "artist": "Masakatsu Takagi",
+    "album": "Marginalia #213"
+  },
+  {
     "ts": "2027-01-01T06:58:06.621Z",
     "when": "Jan 1 · 6:58 AM",
     "title": "Cicadas",
@@ -691,12 +698,5 @@
     "title": "Time Resting on Itself",
     "artist": "Nebula Drift",
     "album": "Time Resting on Itself"
-  },
-  {
-    "ts": "2026-12-30T05:45:20.909Z",
-    "when": "Dec 30 · 5:45 AM",
-    "title": "Measure",
-    "artist": "Brkati Madjinca",
-    "album": "Measure"
   }
 ]
